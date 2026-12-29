@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+id = "contour_slicer"
+version = "3.5.2"
+name = "Topological Contour Slicer"
+tagline = "Slice contours and reconstruct continuous or stepped terrain"
+maintainer = "Ádám Pálvölgyi"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+tags = ["3D View", "Mesh", "Import-Export"]
+
+[permissions]
+files = "Read optional local fonts and export user-selected contour files"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  ".git/",
+  ".gitignore",
+  "smoke_test.py",
+  "*.zip",
+]
