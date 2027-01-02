@@ -6,6 +6,11 @@ Turn a terrain model, a survey mesh, or a photogrammetry surface into editable c
 
 **Current public release:** 3.5.2 · **Blender:** 4.2 or newer (declared minimum; verified on Blender 4.3.2) · **License:** MIT
 
+### Project website
+
+[Contour Slicer for Blender – features, installation and documentation](https://adampalvolgyi-cpu.github.io/contour-slicer/)
+
+
 ## Features
 
 | Tool | Purpose |
